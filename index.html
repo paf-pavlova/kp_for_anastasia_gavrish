@@ -35,7 +35,7 @@
             box-shadow: 0 20px 60px rgba(15, 43, 74, 0.08);
             padding: 40px 32px 24px;
             transition: padding 0.2s;
-            border-top: 6px solid #1a73e8;
+            border-top: 6px solid #6C2BD9;
         }
 
         /* ===== TYPOGRAPHY ===== */
@@ -46,7 +46,7 @@
             font-weight: 600;
             line-height: 1.25;
             letter-spacing: -0.01em;
-            color: #0f2b4a;
+            color: #1a1a2e;
         }
 
         h1 {
@@ -65,12 +65,12 @@
             color: #2d3b4f;
         }
         a {
-            color: #1a73e8;
+            color: #6C2BD9;
             text-decoration: none;
             transition: color 0.2s, border-color 0.2s;
         }
         a:hover {
-            color: #0f2b4a;
+            color: #4a1a9e;
         }
 
         .text-muted {
@@ -88,20 +88,20 @@
             border-radius: 60px;
             font-weight: 600;
             font-size: 1rem;
-            background: #1a73e8;
+            background: #6C2BD9;
             color: #ffffff;
             border: none;
             cursor: pointer;
             transition: background 0.25s, transform 0.15s, box-shadow 0.25s;
             text-align: center;
             line-height: 1.4;
-            box-shadow: 0 4px 12px rgba(26, 115, 232, 0.30);
+            box-shadow: 0 4px 12px rgba(108, 43, 217, 0.30);
             letter-spacing: 0.01em;
         }
         .btn:hover {
-            background: #1558b0;
+            background: #4a1a9e;
             transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(26, 115, 232, 0.35);
+            box-shadow: 0 8px 24px rgba(108, 43, 217, 0.35);
         }
         .btn:active {
             transform: translateY(0);
@@ -109,12 +109,12 @@
 
         .btn-outline {
             background: transparent;
-            color: #1a73e8;
-            border: 2px solid #1a73e8;
+            color: #6C2BD9;
+            border: 2px solid #6C2BD9;
             box-shadow: none;
         }
         .btn-outline:hover {
-            background: #1a73e8;
+            background: #6C2BD9;
             color: #ffffff;
         }
 
@@ -136,7 +136,7 @@
         .hero-content .badge {
             display: inline-block;
             background: #eef3f9;
-            color: #1a73e8;
+            color: #6C2BD9;
             font-size: 0.8rem;
             font-weight: 600;
             padding: 4px 14px;
@@ -147,12 +147,12 @@
         .hero-content h1 {
             font-size: 2.4rem;
             margin-bottom: 4px;
-            color: #0f2b4a;
+            color: #1a1a2e;
         }
         .hero-content .role {
             font-size: 1.15rem;
             font-weight: 500;
-            color: #1a73e8;
+            color: #6C2BD9;
             margin-bottom: 12px;
         }
         .hero-content .tagline {
@@ -182,8 +182,8 @@
             align-items: center;
             justify-content: center;
             overflow: hidden;
-            border: 4px solid #1a73e8;
-            box-shadow: 0 8px 24px rgba(26, 115, 232, 0.12);
+            border: 4px solid #6C2BD9;
+            box-shadow: 0 8px 24px rgba(108, 43, 217, 0.12);
             transition: box-shadow 0.3s;
         }
         .hero-avatar img {
@@ -216,12 +216,12 @@
         }
         .section-title h2 {
             margin-bottom: 0;
-            color: #0f2b4a;
+            color: #1a1a2e;
         }
         .section-title .line {
             flex: 1;
             height: 2px;
-            background: linear-gradient(90deg, #1a73e8 0%, #f5f7fa 100%);
+            background: linear-gradient(90deg, #6C2BD9 0%, #f5f7fa 100%);
         }
 
         .card {
@@ -233,7 +233,7 @@
         }
         .card:hover {
             background: #f2f5fa;
-            box-shadow: 0 4px 16px rgba(26, 115, 232, 0.06);
+            box-shadow: 0 4px 16px rgba(108, 43, 217, 0.06);
         }
         .card-white {
             background: #ffffff;
@@ -268,7 +268,7 @@
             justify-content: center;
         }
         .screenshot-placeholder:hover {
-            border-color: #1a73e8;
+            border-color: #6C2BD9;
             background: #e9eef6;
         }
         .screenshot-placeholder .icon {
@@ -280,35 +280,14 @@
             font-weight: 500;
         }
 
-        /* ===== TABLE STYLES ===== */
-        .table-wrap {
-            overflow-x: auto;
-            margin: 16px 0 4px;
-            border-radius: 16px;
-            border: 1px solid #eef2f7;
+        .screenshot-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 12px;
         }
-        .table-wrap table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.9rem;
-            min-width: 600px;
-        }
-        .table-wrap th,
-        .table-wrap td {
-            padding: 12px 16px;
-            text-align: left;
-            border-bottom: 1px solid #eef2f7;
-        }
-        .table-wrap th {
-            background: #f2f6fb;
-            color: #0f2b4a;
-            font-weight: 600;
-        }
-        .table-wrap tr:last-child td {
-            border-bottom: none;
-        }
-        .table-wrap tr:hover td {
-            background: #f8faff;
+        .screenshot-grid .screenshot-placeholder {
+            min-height: 160px;
         }
 
         /* ===== KEYWORDS ===== */
@@ -330,7 +309,7 @@
             transition: border-color 0.2s, background 0.2s;
         }
         .keyword-list li:hover {
-            border-color: #1a73e8;
+            border-color: #6C2BD9;
             background: #f2f6fb;
         }
 
@@ -354,11 +333,11 @@
             transition: border-color 0.2s, background 0.2s;
         }
         .stages .stage-item:hover {
-            border-color: #1a73e8;
+            border-color: #6C2BD9;
             background: #f2f6fb;
         }
         .stages .stage-item .arrow {
-            color: #1a73e8;
+            color: #6C2BD9;
             font-weight: 300;
             margin: 0 2px;
         }
@@ -376,23 +355,23 @@
             border-radius: 18px;
             padding: 22px 24px;
             transition: border-color 0.25s, box-shadow 0.25s, transform 0.2s;
-            border-top: 4px solid #1a73e8;
+            border-top: 4px solid #6C2BD9;
         }
         .pricing-card:hover {
-            border-color: #1a73e8;
-            box-shadow: 0 8px 28px rgba(26, 115, 232, 0.08);
+            border-color: #6C2BD9;
+            box-shadow: 0 8px 28px rgba(108, 43, 217, 0.08);
             transform: translateY(-4px);
         }
         .pricing-card .name {
             font-weight: 700;
             font-size: 1.1rem;
-            color: #0f2b4a;
+            color: #1a1a2e;
             margin-bottom: 4px;
         }
         .pricing-card .price {
             font-size: 1.8rem;
             font-weight: 700;
-            color: #0f2b4a;
+            color: #1a1a2e;
             margin: 6px 0 8px;
         }
         .pricing-card .price small {
@@ -427,11 +406,11 @@
             font-weight: 500;
             border-bottom: 1px solid transparent;
             transition: border-color 0.2s;
-            color: #0f2b4a;
+            color: #1a1a2e;
         }
         .contacts-grid .contact-item a:hover {
-            border-bottom-color: #1a73e8;
-            color: #1a73e8;
+            border-bottom-color: #6C2BD9;
+            color: #6C2BD9;
         }
 
         /* ===== IMPORTANT BLOCK ===== */
@@ -443,7 +422,7 @@
             margin-top: 12px;
         }
         .important-block strong {
-            color: #0f2b4a;
+            color: #1a1a2e;
         }
 
         /* ===== FOOTER ===== */
@@ -460,10 +439,10 @@
             color: #5b6f84;
         }
         .footer a {
-            color: #1a73e8;
+            color: #6C2BD9;
         }
         .footer a:hover {
-            color: #0f2b4a;
+            color: #4a1a9e;
         }
 
         /* ===== RESPONSIVE ===== */
@@ -491,9 +470,8 @@
             .pricing-grid {
                 grid-template-columns: 1fr;
             }
-            .table-wrap table {
-                min-width: 500px;
-                font-size: 0.8rem;
+            .screenshot-grid {
+                grid-template-columns: 1fr;
             }
         }
 
@@ -564,13 +542,8 @@
                 flex-direction: column;
                 text-align: center;
             }
-            .table-wrap table {
-                min-width: 400px;
-                font-size: 0.75rem;
-            }
-            .table-wrap th,
-            .table-wrap td {
-                padding: 8px 10px;
+            .screenshot-grid {
+                grid-template-columns: 1fr;
             }
         }
 
@@ -587,7 +560,7 @@
                 box-shadow: none;
                 border-radius: 0;
                 padding: 24px 20px;
-                border-top: 6px solid #1a73e8;
+                border-top: 6px solid #6C2BD9;
             }
             .card:hover {
                 background: #f7f9fc;
@@ -603,9 +576,6 @@
             .screenshot-placeholder {
                 border: 2px dashed #c9d5e3;
                 background: #f7f9fc;
-            }
-            .table-wrap table {
-                font-size: 0.8rem;
             }
         }
     </style>
@@ -638,7 +608,29 @@
 
         <main>
 
-            <!-- ===== БЛОК 1: ЧТО ТАКОЕ КОНТЕКСТНАЯ РЕКЛАМА ===== -->
+            <!-- ===== БЛОК 1: КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ ДЛЯ АНАСТАСИИ ===== -->
+            <section>
+                <div class="section-title">
+                    <h2>Коммерческое предложение</h2>
+                    <span class="line"></span>
+                </div>
+                <div class="card">
+                    <p><strong>Для:</strong> Анастасия Гавриш — Эксперт по продажам</p>
+                    <p><strong>Сайт:</strong> <a href="https://salespeak.ru/new" target="_blank" rel="noopener">https://salespeak.ru/new</a></p>
+                    <p><strong>От:</strong> Павлова Анна Федоровна</p>
+                    <div style="margin-top:16px; padding-top:16px; border-top:1px solid #eef2f7;">
+                        <p style="font-size:1.05rem; color:#1a1a2e;">
+                            <strong>Уважаемая, Анастасия Гавриш!</strong>
+                        </p>
+                        <p>
+                            Предлагаю Вам комплексную настройку рекламы в Google Ads и веб-аналитики,
+                            для привлечения целевых покупателей на Ваши услуги.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== БЛОК 2: ЧТО ТАКОЕ КОНТЕКСТНАЯ РЕКЛАМА ===== -->
             <section>
                 <div class="section-title">
                     <h2>Что такое контекстная реклама?</h2>
@@ -655,17 +647,24 @@
                         <strong>Преимуществом</strong> такой рекламы является то, что она показывается
                         <strong>только целевой аудитории</strong>.
                     </p>
-                    <div style="margin-top:24px;">
+
+                    <h3 style="margin-top:28px; font-size:1.1rem; color:#1a1a2e;">Примеры рекламных объявлений</h3>
+                    <div class="screenshot-grid">
                         <div class="screenshot-placeholder">
                             <div class="icon">🖼</div>
-                            <div class="label">Пример рекламы</div>
-                            <span class="text-muted text-small" style="margin-top:6px;">(вставьте скриншот рекламного объявления)</span>
+                            <div class="label">Скриншот 1</div>
+                            <span class="text-muted text-small" style="margin-top:6px;">(вставьте изображение)</span>
+                        </div>
+                        <div class="screenshot-placeholder">
+                            <div class="icon">🖼</div>
+                            <div class="label">Скриншот 2</div>
+                            <span class="text-muted text-small" style="margin-top:6px;">(вставьте изображение)</span>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- ===== БЛОК 2: ПРЕИМУЩЕСТВА ===== -->
+            <!-- ===== БЛОК 3: ПРЕИМУЩЕСТВА ===== -->
             <section>
                 <div class="section-title">
                     <h2>Преимущества настройки контекстной рекламы</h2>
@@ -691,27 +690,6 @@
                     <div class="card card-white" style="grid-column: 1 / -1;">
                         <h3>🚀 Мгновенный старт</h3>
                         <p class="text-muted">Рекламные кампании могут запускаться и привлекать клиентов практически мгновенно после настройки и подключения каналов.</p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- ===== БЛОК 3: ПОСАДОЧНАЯ СТРАНИЦА ===== -->
-            <section>
-                <div class="section-title">
-                    <h2>Посадочная страница — 50% успеха</h2>
-                    <span class="line"></span>
-                </div>
-                <div class="card">
-                    <p>
-                        В работе с рекламой на <strong>50% результата</strong> влияет посадочная страница.
-                        Я провожу аудит и даю рекомендации по её улучшению, чтобы повысить конверсию.
-                    </p>
-                    <div style="margin-top:16px;">
-                        <div class="screenshot-placeholder" style="min-height:160px;">
-                            <div class="icon">🖼</div>
-                            <div class="label">Пример посадочной страницы</div>
-                            <span class="text-muted text-small" style="margin-top:6px;">(вставьте скриншот или схему)</span>
-                        </div>
                     </div>
                 </div>
             </section>
@@ -780,69 +758,16 @@
                 </ul>
             </section>
 
-            <!-- ===== БЛОК 5: РАСЧЁТ МЕДИАПЛАНА ===== -->
+            <!-- ===== БЛОК 5: РАСЧЁТ МЕДИАПЛАНА (СКРИНШОТ) ===== -->
             <section>
                 <div class="section-title">
                     <h2>Расчёт медиаплана</h2>
                     <span class="line"></span>
                 </div>
-                <div class="card">
-                    <div class="table-wrap">
-                        <table>
-                            <thead>
-                                <tr>
-                                    <th>Показатель</th>
-                                    <th>При макс. стоимости клика</th>
-                                    <th>При средней стоимости клика</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Предполагаемые клики, шт</td>
-                                    <td>3 575</td>
-                                    <td>3 575</td>
-                                </tr>
-                                <tr>
-                                    <td>Предполагаемые показы, шт</td>
-                                    <td>100 000</td>
-                                    <td>100 000</td>
-                                </tr>
-                                <tr>
-                                    <td>Предполагаемый расход, ₽</td>
-                                    <td>94 033,80</td>
-                                    <td>23 508,45</td>
-                                </tr>
-                                <tr>
-                                    <td>CTR, %</td>
-                                    <td>7 263,40</td>
-                                    <td>765,85</td>
-                                </tr>
-                                <tr>
-                                    <td>Цена заявки при конверсии 1%, ₽</td>
-                                    <td>426 340,00</td>
-                                    <td>46 585,00</td>
-                                </tr>
-                                <tr>
-                                    <td>Цена заявки при конверсии 3%, ₽</td>
-                                    <td>118 780,00</td>
-                                    <td>112 195,00</td>
-                                </tr>
-                                <tr>
-                                    <td>Цена заявки при конверсии 5%, ₽</td>
-                                    <td>185 268,00</td>
-                                    <td>181 317,00</td>
-                                </tr>
-                                <tr>
-                                    <td>Цена заявки при конверсии 7%, ₽</td>
-                                    <td>—</td>
-                                    <td>—</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <p class="text-muted text-small" style="margin-top:12px;">
-                        * Данные приведены для всей кампании.
-                    </p>
+                <div class="screenshot-placeholder" style="min-height:240px;">
+                    <div class="icon">🖼</div>
+                    <div class="label">Вставьте скриншот расчёта медиаплана</div>
+                    <span class="text-muted text-small" style="margin-top:6px;">(замените этот блок на изображение)</span>
                 </div>
             </section>
 
@@ -923,7 +848,7 @@
                     </div>
                 </div>
 
-                <div style="margin-top:20px; background:#f2f6fb; border-radius:16px; padding:20px 24px; border-left:4px solid #1a73e8;">
+                <div style="margin-top:20px; background:#f2f6fb; border-radius:16px; padding:20px 24px; border-left:4px solid #6C2BD9;">
                     <p style="margin-bottom:6px;">
                         <strong>Условия оплаты:</strong> Подготовка рекламной кампании начинается после
                         <strong>50% предоплаты</strong>.
@@ -976,8 +901,12 @@
                             <span class="emoji">💬</span>
                             <a href="https://t.me/AFPAVLOVA" target="_blank" rel="noopener">@AFPAVLOVA</a>
                         </div>
+                        <div class="contact-item">
+                            <span class="emoji">🌐</span>
+                            <a href="https://max.ru/id381112224360_biz" target="_blank" rel="noopener">MAX</a>
+                        </div>
                     </div>
-                    <p style="margin-top:16px; font-weight:500; color:#0f2b4a;">Буду рада сотрудничеству!</p>
+                    <p style="margin-top:16px; font-weight:500; color:#1a1a2e;">Буду рада сотрудничеству!</p>
                 </div>
             </section>
 
